@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+
+<h1>Formulario de contacto</h1>
+
+<form method="POST" action="/api/contactos/alta">
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Mensaje:</label><br>
+    <textarea name="mensaje" required></textarea><br><br>
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+<br>
+<a href="/api/contactos/listado">Ver consultas</a>
+<br>
+<a href="/">Volver</a>
+
+</body>
+</html>
